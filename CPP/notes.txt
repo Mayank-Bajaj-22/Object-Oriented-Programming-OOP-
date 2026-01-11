@@ -1,0 +1,17 @@
+OOP - its is basically a styling of writing a code, not a data structure -> classes and objects use
+
+Classes - group of these entities
+    - blueprint of object
+
+Objects - entities in the real world 
+    - properties / attribute
+    - functions / member functions / methods
+
+Access Modifiers - keyword
+    - private - data and methods accessible inside class / friend function
+    - public - data and methods accessible to everyone 
+    - protected - data and methods accessible inside class & to its derived class 
+
+    by default all data member and functions are private
+    
+Getters ans Setters - special method jinko class ke sath banate hai 
