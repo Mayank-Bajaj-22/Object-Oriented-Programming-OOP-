@@ -16,3 +16,6 @@ Access Modifiers - keyword
     
 Getters ans Setters - special method jinko class ke sath banate hai 
     - hum kuch properties ka direct access main function ya kisi function ko dena nhi chahte jab use karte hai
+
+Encapsulation - 
+    - encapsulation is wrapping up of data & member functions (methods) in a single unit. It also implements data hiding.
