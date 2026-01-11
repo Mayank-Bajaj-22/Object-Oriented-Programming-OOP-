@@ -19,3 +19,23 @@ Getters ans Setters - special method jinko class ke sath banate hai
 
 Encapsulation - 
     - encapsulation is wrapping up of data & member functions (methods) in a single unit. It also implements data hiding.
+
+Constructor - 
+    - special method invoked automatically at the time of object creation. Used for initilisation.
+        - same name as class
+        - constructor doesn't have a return type
+        - only called once (automatically), at object creation
+        - memory allocation happens when constuctor is called
+
+    - this is a special pointer in C++ that points to the current object.
+        this -> prop is same as *(this).prop
+
+    - mainly 2 type of constructors - 
+        1. non-parmaterised constructor (default)
+        2. parmaterised constructor -> initilaisation (paramters)
+        3. copy constructor
+
+    - this above constructor in same class is none as constructor overloading
+
+Copy Constructor -
+    - special constructor (default) used to copy properties of one object into another.
