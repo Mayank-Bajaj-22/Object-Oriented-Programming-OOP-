@@ -84,3 +84,13 @@ Polymorphism -
             - virtual function are dynamic in nature.
             - defined by the keyword "virtual" inside a base class and are always declared with base class and overriden in a child class.
             - a virtual function is called during runtime.
+Abstraction - 
+    - hidding all unneccessary details & showing only the important parts
+    - 2 main way of implementation of abstaction:
+        1. using access secifiers
+        2. Abstract classes & Pure Virtual Functions
+            - Abstract class ki kabhi object nhi banti, iska kaam hota hai inheritance karna or child class ke liye blueprint dena and have at least one pure virtual functions.
+            - Abstract class Properties: 
+                - abstract classes are used to provide a base class from which other classes can be derived.
+                - they can be instantiated and are meant to be inherited.
+                - abstract classes are typically used to define an interface for derived classes.
