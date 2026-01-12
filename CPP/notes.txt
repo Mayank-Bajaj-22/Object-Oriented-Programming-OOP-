@@ -65,4 +65,13 @@ Inheritance -
         5. Hybrid Inheritance: Base class to multiple derived class and one derived class to another derived class
 
 Polymorphism -
-    
+    - Polymorphism is the ability of objects to take on different forms or behave in different was depending on the context in which they are used.
+    - Complile Time Polymorphism
+        - Function Overloading: 
+            - complie type pe decide hoga konsa function call karna hai according to paramters.
+        - Operator Overloading: 
+            - obj1 + obj2 = obj3
+            - example: complex no. adding 
+            - syntax:  
+                returnType operator opSymbol() {..}
+    - Run Time Polymorphism
