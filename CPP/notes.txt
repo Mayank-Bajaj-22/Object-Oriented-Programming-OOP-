@@ -77,5 +77,10 @@ Polymorphism -
     - Run Time Polymorphism
         - function overriding:
             - parent & child both contain the same function with different implementation. The parent class function is said to be overridden.
+            - isme compulsory nhi hota hai derived class me vapis function ko likhna jo parent class me likhna 
         - virtual functions:
             - a virtual function is a member function that you  expect to be redefined in derived classes.
+            - isme compulsory hota hai derived class me vapis function ko likhna jo parent class me likhna 
+            - virtual function are dynamic in nature.
+            - defined by the keyword "virtual" inside a base class and are always declared with base class and overriden in a child class.
+            - a virtual function is called during runtime.
