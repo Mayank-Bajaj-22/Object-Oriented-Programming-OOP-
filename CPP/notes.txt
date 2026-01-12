@@ -75,3 +75,7 @@ Polymorphism -
             - syntax:  
                 returnType operator opSymbol() {..}
     - Run Time Polymorphism
+        - function overriding:
+            - parent & child both contain the same function with different implementation. The parent class function is said to be overridden.
+        - virtual functions:
+            - a virtual function is a member function that you  expect to be redefined in derived classes.
